@@ -2962,11 +2962,12 @@ cctv-1hd[geo-blocked],https://stream1.freetv.fun/d61aa6b7302b43c9b1a30ebe8f085d7
 cctv-1hd[geo-blocked],https://stream1.freetv.fun/5c2643aa787dcf394c083f4b9b4e085cfd6f088a2e6920e19ec5e5026a6f01dc.m3u8
 cctv-1[geo-blocked],https://stream1.freetv.fun/aca593418a5d387996e89adf3a0452856e5623d7759d2ff35078a7e3968f47e8.m3u8
 cctv-4k超[geo-blocked],https://stream1.freetv.fun/5d4213276b9703523ca4f8cbf694ad036106486cfa7c37443a8385da27dd3feb.m3u8
-cctv-4k超[geo-blocked],https://stream1.freetv.fun/2e338d7416c3646f38a085799295f137668d96a80a4393b71f1b82735ebdc7e8.m3u8
+cctv-4k超,https://stream1.freetv.fun/2e338d7416c3646f38a085799295f137668d96a80a4393b71f1b82735ebdc7e8.m3u8
 cctv-4k超[geo-blocked],https://stream1.freetv.fun/3788e4fd295011461ce6ef1f10f19c7a7b379cd6adc4e7892222e5b140f1fb0f.m3u8
 cctv1[geo-blocked],https://stream1.freetv.fun/1e233c3fa02ad66a59876f9f9d5500a9b99b490836014ad39c51e69a17b3c563.m3u8
 cctv-1hd[geo-blocked],https://stream1.freetv.fun/fb9d0546553a21c4591a86f298dad5f4b1556dc13b03d1aaa1c17d787f27678e.m3u8
 discoverykids,https://stream1.freetv.fun/bb7f1ff370bc4f3fedd17c6a6745f85c3ff4d805f979f661e5e3f5631e8e0bd7.m3u8
+themoviechannel,https://stream1.freetv.fun/ef14d44436684deaf56ed5c8f9831e037d4c0663bb5799e2ed677681e1a6008c.m3u8
 themovieclub,https://stream1.freetv.fun/2ce573e25208bd1625350e6a9adb61ecec2e0aaad023fa2fe55173128037c7e6.m3u8
 now新闻[geo-blocked],https://stream1.freetv.fun/9dec549cbac511cacca85d2e5738d965955eadcb5b4fe5974ae97fdf4733ae72.ctv
 rthk31,https://stream1.freetv.fun/bcd3e759b0c9f8807280e9cb8fc50c6919ffad577b1d5d21f392f601d93301bc.ctv
@@ -3063,7 +3064,7 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 句容党建,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 句容影院,http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
 句容生活,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-哈尔滨都市咨询,http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
+安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 广西国际,https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
@@ -3072,11 +3073,12 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 滦平新闻,http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 福建公共,https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
 镇江新闻综合,http://cm-wshls.homecdn.com/live/2aa50.m3u8
+长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 东丰,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 九台,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
@@ -3095,8 +3097,8 @@ CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 龙井,http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
 笑看风云,https://live.metshop.top/huya/29465858
 谈判专家,https://live.metshop.top/yy/1382735560
-风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 
 https://jihulab.com/-/snippets/5265/raw/main/.txt,#genre#
@@ -3366,7 +3368,7 @@ America'sNextTopModel,https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8
 America'sTestKitchen,https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
 America'sVoice,https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 America'sVoiceNews,https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
-AmericanHeroesChannel,http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+AmericanHeroesChannel,http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 AmericanNinjaWarrior,https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 Ameritrade[Not24/7],https://tdameritrade-vizio.amagi.tv/playlist.m3u8
@@ -3436,6 +3438,7 @@ BellatorMMA,https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 BerksCommunityTV,https://livestream.telvue.com/berkscmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 BestofBATVChannel,https://livestream.telvue.com/billerica4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 BestofDrPhil,https://44afb29d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRHJQaGlsX0hMUw/playlist.m3u8
+BET(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
 BETCinema,https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 BETClassicsPlutoTV,https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
 BETComedyMovies,https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
@@ -3505,7 +3508,7 @@ CanelaTV,https://d3cx6yargdnl7q.cloudfront.net/canelatv.m3u8
 CapitalCityConnectionMontgomery[Not24/7],https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8
 CarChase,https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 Cars.TV,https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
-CartoonNetwork(UnitedStates)[Not24/7;Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+CartoonNetwork(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
 CartoonNetwork(UnitedStates)West[Geo-blocked],http://212.5.144.156:8080/cartoon/index.m3u8
 CatholicFaithNetwork,https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
 CatholicTV,https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
@@ -3693,9 +3696,9 @@ DidgahTV(576p),https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
 DiscoveryChannel(UnitedStates),http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 DiscoveryScience(UnitedStates),http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 DiscoveryTurbo(UnitedStates),http://41.205.93.154/ESPNNEWS/index.m3u8
-DisneyChannel(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
-DisneyJunior(UnitedStates)[Not24/7],https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
-DisneyXD(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+DisneyChannel(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+DisneyJunior(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+DisneyXD(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 DistrictofColumbiaNetwork,https://video.oct.dc.gov/out/u/DCN.m3u8
 DiyaTV,https://stream.diyatvinc.com/diya.m3u8
 DKN,https://video.oct.dc.gov/out/u/DKN.m3u8
@@ -3722,10 +3725,12 @@ EntertainmentTonight,https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 EntrepreneurTV,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506
 ES.TV,https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8
 ESNETV,http://168.196.127.137:6001/play/a071/index.m3u8
+ESPN2,http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 ESPN2HD,http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-ESPN(UnitedStates)[Geo-blocked],http://212.5.144.156:8080/espn/index.m3u8
+ESPN(UnitedStates),http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 ESPN(UnitedStates)HD,http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 ESPNDeportes,http://168.228.194.242:48002/play/a0of/index.m3u8
+ESPNU,http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 ESPNUHD,http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 EstrellaGames,https://estrella-games-oando.amagi.tv/playlist.m3u8
 EstrellaNews,https://estrella-news-oando.amagi.tv/playlist.m3u8
@@ -3738,6 +3743,7 @@ FailArmy,https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
 FairgroundAICreatorTV,https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8
 FaithTV,https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
 FamilyTies,https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8
+FanDuelTV,http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 Farscape,https://jmp2.uk/plu-699c1b4c9c3b075ecd513139.m3u8
 FashionFinds,https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
 FastTV,https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
@@ -3763,6 +3769,7 @@ FNXKVCR-DT[Geo-blocked],https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr
 FoodNetwork(UnitedStates),http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 ForensicFiles,https://jmp2.uk/plu-62e92392a3e6270007f562e8.m3u8
 ForeverKids,https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
+Fox,http://23.237.104.27:8080/USA_FOX/index.m3u8
 FoxKBSI[Not24/7],https://live.field59.com/kbsi/kbsi1/playlist.m3u8
 FoxKCPQ,https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
 FoxKDFW,https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
@@ -3798,13 +3805,14 @@ FoxNewsChannel,https://tvsen6.aynaott.com/foxnews/index.m3u8
 FoxNewsRadio,https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 FoxSoul,https://foxsoul-vizio.amagi.tv/playlist.m3u8
 FoxSports1,http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+FoxSports2,http://23.237.104.27:8080/USA_FS1/index.m3u8
 FoxWeather,https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
 FoxWeatherKTVU,https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
 FoxWeatherWFLD[Geo-blocked],https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
 FoxWeatherWOFL,https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
 FreeSpeechTV,https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
 FreeStuff(576p)[Not24/7],https://31u.duckdns.org/hls/stream.m3u8
-Freeform,https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9
+Freeform,http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 FrightFlix,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
 FTFSports,https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 FuboSportsNetwork,https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
@@ -3813,7 +3821,7 @@ FunRoads,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978
 FunnyAF,https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
 Fuse,http://23.237.104.106:8080/USA_FUSE/index.m3u8
 FX(UnitedStates),http://23.237.104.27:8080/USA_FX/index.m3u8
-FXX,https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
+FXX,http://23.237.104.27:8080/USA_FXX/index.m3u8
 FYI,https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0
 G10TV,https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8
 GalavisionEastHD[Geo-blocked],https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
@@ -3853,6 +3861,7 @@ GreaterLoveTV,https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
 GritXtra,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8
 GrjngoWesternMovies,https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
 Gunsmoke,https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
+HallmarkChannel,http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 HallmarkMovies&More,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 HallmarkMystery[Geo-blocked],http://41.205.93.154/HALLMARK/index.m3u8
 HappyDays,https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
@@ -3862,6 +3871,7 @@ HarvestUSA(576p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564
 HasbroLegends[Geo-blocked],https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
 HauntTV,https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8
 HBCU-GOSports,https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+HBOComedy,http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 HBTV,https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 HCTVEducationalAccessChannel,https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
 HCTVGovernmentChannel,https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
@@ -3923,7 +3933,7 @@ JerseyShore,https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8
 JewelryTV2,https://cdn.jwplayer.com/live/broadcast/0rrJ3kkM.m3u8
 JewelryTV,https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
 JewishLifeTelevision,https://jlt-jltv-strimm.otteravision.com/jlt/jltv/jltv.m3u8
-JoelOsteenNetwork,https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8
+JoelOsteenNetwork,https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
 JohnnyCarsonTV,https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
 Journy,https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 JudgeFaith[Geo-blocked],https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8
@@ -3978,7 +3988,7 @@ LeominsterTVGovernment,https://livestream.telvue.com/leominster3/f7b44cfafd5c522
 LeominsterTVPublic[Not24/7],https://livestream.telvue.com/leominster1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 LexTV,https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8
 LGTV,https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8
-LifetimeMovies,https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
+LifetimeMovies,http://23.237.104.27:8080/USA_LMN/index.m3u8
 LifevisionTV(406p)[Not24/7],https://tgn.bozztv.com/lifevision/lifevision/index.m3u8
 LindellTV,https://rumble.com/live-hls/6v67mu/playlist.m3u8
 LittleStarsUniverse,https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
@@ -4134,6 +4144,7 @@ NCMEducational&KidsChannel,https://reflect-npa.cablecast.tv/live-9/live/live.m3u
 NCMGovernment&PoliticsChannel,https://reflect-npa.cablecast.tv/live-8/live/live.m3u8
 NCMMainChannel,https://reflect-npa.cablecast.tv/live-6/live/live.m3u8
 NCTV79,https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+NESN,http://23.237.104.106:8080/USA_NESN/index.m3u8
 NewK-POP,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
 NewK.MOVIES,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
 News12+LongIsland[Geo-blocked],https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
@@ -4151,11 +4162,11 @@ NewsmaxSpanish,https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index
 NewsmaxTV,https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 Newsy,https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 NFLChannel,https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
+NFLNetwork,http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 NHLNetwork,https://nhl-firetv.amagi.tv/playlist.m3u8
 NHRATV,https://d265y4sk8257lt.cloudfront.net/nh.m3u8
-NickJr.(UnitedStates),http://212.5.144.156:8080/nickjr/index.m3u8
+NickJr.(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 NickJr.PlutoTV,https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
-Nickelodeon(UnitedStates),http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 Nickelodeonenespanol,https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 NickelodeonPlutoTV,https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
 Nicktoons(UnitedStates),http://41.205.93.154/NICKTOONS/index.m3u8
@@ -4190,6 +4201,7 @@ OutsideTV,https://outsidetv-firetv.amagi.tv/playlist.m3u8
 OvercomersTV,https://glorystartv.live/Overcomers/index.m3u8
 Overtime,https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
 OWN,http://23.237.104.106:8080/USA_OWN/index.m3u8
+OxygenTrueCrime,http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
 Pac-12Insider,https://pac12-firetv.amagi.tv/playlist.m3u8
 PacificIslandNetwork,https://cdn.vegasplus.us/vegas/mpin/playlist.m3u8
 PalmBeachesTV,https://live.feed.thepalmbeaches.tv/index.m3u8
@@ -4319,7 +4331,7 @@ Recipe.TV,https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 RedApple21[Not24/7],https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
 RedBullTVUS,https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 RedADvenirTVKSCE(360p),https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8
-Reelz,https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
+Reelz,http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
 ReelzFamous&Infamous,https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
 RetroTV[Geo-blocked],https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
 RetrovisionTV[Not24/7],https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
@@ -4378,7 +4390,9 @@ ShemarooBollywood,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooent
 Shin-chan,https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
 ShopLC,https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
 Shout!FactoryTV,https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
+Showtime2,http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
 ShowtimeFamilyZone,http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+ShowtimeShowcase,http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 SitcomLegends,https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 SketchyAF,https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
 SkwadPlay,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
@@ -4416,6 +4430,8 @@ StarTrek:Voyager,https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 Starz,http://23.237.104.27:8080/USA_STARZ/index.m3u8
 StarzWest,http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 StarzComedy,http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+StarzEdge,http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+StarzEncore,http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 StarzEncoreSpanish,http://168.228.44.241:9998/play/a0e1/index.m3u8
 StarzKids&Family,http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 StingrayGreatestHolidayHits,https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
@@ -4425,6 +4441,7 @@ StoryTelevisionWCIU-TV,https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/
 StrykTV,https://fffffff110156200.tvustream.com:8298/ryfy.m3u8
 SUMtvEnglish,https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8
 SUMtvLatino,https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
+SundanceTV[Not24/7],http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 SuperSimpleSongs,https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 SupernaturalDrama,https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
 Survivor,https://amg00627-amg00627c16-samsung-nz-2811.playouts.now.amagi.tv/playlist/amg00627-banijayfast-survivor-samsungnz/playlist.m3u8
@@ -4444,7 +4461,7 @@ TBNPacific,https://broadcast.tbnpacific.org.au:4430/stream/TBNPacificTV/playlist
 TBNUkraine,https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8
 TBS[Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
 TBSWest[Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
-TCM(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+TCM(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 TCM(UnitedStates)West[Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 TCT,https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
 TED,https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
@@ -4484,6 +4501,7 @@ TheJudgeJudyChannel,https://jmp2.uk/plu-6283d51144ad8f0007fa382d.m3u8
 TheLoop,https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
 TheLoveBoat,https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 TheMontereyChannel,https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8
+TheMovieChannel,http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 TheNest,https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 TheNewDetectives,https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8
 TheNowNetwork[Not24/7],https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
@@ -4509,6 +4527,7 @@ Three'sCompany,https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
 TimelessTV,https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 TinTV,https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 TinyHouseNation,https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8
+TLC(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
 TLNKQSL,https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
 TLNMediaChicago,https://fuel-streaming-prod01.fuelmedia.io/v1/sem/cb165faa-41c9-42ad-83ee-ad5ca9fb927c.m3u8
 TLNMediaSanFrancisco,https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76b71c17.m3u8
@@ -4647,7 +4666,7 @@ WHOH-TV(360p),https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x
 Wild'NOut,https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
 WillametteFallsMediaCenter,https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
 Willow,https://tvsen5.aynaott.com/willowhd/index.m3u8
-WillowSports,https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+WillowSports,https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 WindowTV,https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
 WineWatches&Whiskey,https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8
 WipeoutXtra,https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
@@ -4912,6 +4931,7 @@ https://a90120.serv00.net/anbox/p3plink.txt,#genre#
 http://175.178.251.183:6689/live.txt,#genre#
 https://7337.kstore.space/twkj/tvzb.txt,#genre#
 http://8.138.7.223/live.txt,#genre#
+疯狂碰友节,http://8.138.7.223/add.mp4
 CCTV4中文国际,http://8.134.101.151/cctvnews.php?id=cctv4
 CCTV4K超,http://8.134.101.151/cctvnews.php?id=cctv4k
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
