@@ -2501,7 +2501,7 @@ CCTVTheFirstTheater,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 CCTVWeapon&Technology,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 CCTVWomen'sFashionSD,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 CCTVWorldGeographySD,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-CelestialClassicMovies,http://70.39.201.210/gatt/?id=gat%3A%3Acccm
+CelestialClassicMovies,http://70.39.201.210/gatt?id=gat%3A%3Acccm
 CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 CGNTVChinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 CGTN,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
@@ -2516,7 +2516,7 @@ ChineMerveille,https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9
 ChuxiongNewsChannel[Not24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 Close-UpChina,https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 CreaTVChannel15,https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
-CTiEntertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+CTiEntertainment,http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 DAAITV,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 DHA[Not24/7],https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
@@ -2525,8 +2525,8 @@ DiscoveryChannelSoutheastAsia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 DongguanComprehensiveNewsChannel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 DragonTVInternational,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 EBCForeignMovie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
-EBCMovie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
-EBCVariety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+EBCMovie,http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
+EBCVariety,http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 FengshangShoppingChannel,http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
 FujianChildren'sChannel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 FujianComprehensiveChannel,http://120.39.52.202:5140/福建综合
@@ -2541,7 +2541,7 @@ GuangxiVariety&TravelChannel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?a
 GuangzhouTV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 GuizhouTV(2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 HakkaTV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-HarbinComprehensiveNewsChannel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+HarbinComprehensiveNewsChannel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 HarbinMovieChannel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 HebeiTV(540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 HunanEconomyChannel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
@@ -2562,8 +2562,8 @@ MeiAhMovieChannel,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 meWATCHLIVE1,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
 NeiMonggolTV2MongolianCultureChannel,http://1.24.190.98:10080/hls/40/index.m3u8
 NeiMonggolTV(960p),https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
-nowBaoguMovies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
-nowChineseDramaChannel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+nowBaoguMovies,http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
+nowChineseDramaChannel,http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 NTDTV,https://ntd02.akamaized.net/HD-NY/index.m3u8
 NTDTVWest,https://ntd02.akamaized.net/HD-LA/index.m3u8
 NTDTVAsia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
@@ -2586,12 +2586,12 @@ TaiwanIndigenousTV,https://streamipcfapp.akamaized.net/live/_definst_/live_720/k
 TTVNews,https://live.wcetv.com/hls/master-ttvnews.m3u8
 TV2(Malaysia),https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
 TVBRICSChinese,https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
-VideolandDrama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
-VideolandMaxTV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
-VideolandMovie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
-VideolandSports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+VideolandDrama,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
+VideolandMaxTV,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
+VideolandMovie,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
+VideolandSports,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 ViuTV(1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+ViuTVsix,http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 VoATVChina,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 WCETVDigitalChannel31.8,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
@@ -2944,7 +2944,6 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 句容党建,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 句容影院,http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
 句容生活,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 广西国际,https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
@@ -4128,6 +4127,7 @@ PHXTV,https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/phoenix/G1498_006/playlist.m3u8
 PickleballTV[Geo-blocked],https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 PixLTV,https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07
 Placid[Not24/7],https://toy.vcdn.fyi/placid/index.m3u8
+PleasantProgramming–TheRobotMeditationChannel,https://hls.botflix.tv/pleasant-programming/index.m3u8
 PlutoTVAction,https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
 PlutoTVAdventure,https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8
 PlutoTVAnime,https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
@@ -4392,7 +4392,7 @@ TheRifleman,https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 TheWalkTV,https://wggstv16.ddns.net:9953/hls/walk1.m3u8
 TheWalkingDeadenEspanol,https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
 TheWalkingDeadUniverse,https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
-TheWeatherChannel,https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
+TheWeatherChannel,http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8
 TheWildWildWest,https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 TheWordNetwork,https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
 TheYoungTurks,https://tyt-samsungus.amagi.tv/playlist.m3u8
@@ -5546,6 +5546,8 @@ https://gh.tryxd.cn/https://raw.githubusercontent.com/MemoryCollection/IPTV/refs
 
 
 https://iptv.b2og.com/txt/fmml_ipv6.txt,#genre#
+
+
 https://m3u.ibert.me/txt/fmml_dv6.txt,#genre#
 https://m3u.ibert.me/txt/o_cn.txt,#genre#
 Xinjiang_TV_2,http://110.153.180.106:55555/out_3/index.m3u8
@@ -5554,6 +5556,7 @@ Xinjiang_TV_5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playl
 Xizang_TV_Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 CCTV13_,http://74.91.26.218:82/live/cctv13hd.m3u8
 Chifeng_Comprehensive_News_Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+Harbin_Comprehensive_News_Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 CCTV1_,http://74.91.26.218:82/live/cctv1hd.m3u8
 Hebei_TV_(2160p),https://event.pull.hebtv.com/live/live101.m3u8
 CCTV2_,http://74.91.26.218:82/live/cctv2hd.m3u8
